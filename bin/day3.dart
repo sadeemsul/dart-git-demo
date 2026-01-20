@@ -1,4 +1,4 @@
 
 void main(){
-  print("hello class with soso");
+  print("hello class from vs");
 }
